@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prabha — ප්‍රභා</title>
+  <meta http-equiv="refresh" content="3; url=en/index.html">
+  <link rel="alternate" hreflang="en" href="https://prabha.org/en/index.html">
+  <link rel="alternate" hreflang="si" href="https://prabha.org/si/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://prabha.org/en/index.html">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <style>
+    body{font-family:system-ui,"Noto Sans Sinhala","Nirmala UI",sans-serif;background:#33040C;color:#F3E6D8;
+         display:grid;place-items:center;min-height:100vh;margin:0;text-align:center}
+    a{color:#FFD65A;font-weight:600;font-size:1.2rem;margin:0 .8rem}
+    img{margin:0 auto 1rem}
+  </style>
+  <script>
+    // Choose a language: saved choice first, then the browser's language. Default = English.
+    (function () {
+      var lang = "en";
+      try {
+        var saved = localStorage.getItem("prabha-lang");
+        if (saved === "si" || saved === "en") lang = saved;
+        else if ((navigator.language || "").toLowerCase().indexOf("si") === 0) lang = "si";
+      } catch (e) {}
+      location.replace(lang + "/index.html");
+    })();
+  </script>
+</head>
+<body>
+  <div>
+    <img src="assets/logo.png" alt="" height="130" style="height:130px;width:auto">
+    <h1>Prabha · ප්‍රභා</h1>
+    <p><a href="en/index.html">English</a> <a href="si/index.html">සිංහල</a></p>
+  </div>
+</body>
+</html>
